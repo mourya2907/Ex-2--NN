@@ -1,5 +1,5 @@
-<H3>PRABANJAN R</H3>
-<H3>212224230198</H3>
+<H3>Mourya G</H3>
+<H3>212224230170</H3>
 <H3>Date 03/12/2026</H3>
 <H3>Experiment No. 2 </H3>
 ## Implementation of Perceptron for Binary Classification
